@@ -1,3 +1,10 @@
+<!-- cdaprod:branding:start -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo.svg#gh-light-mode-only" alt="Cdaprod/" width="80%">
+  <img src="https://raw.githubusercontent.com/Cdaprod/Cdaprod/main/assets/branding/logo-dark.svg#gh-dark-mode-only" alt="Cdaprod/" width="80%">
+</p>
+<!-- cdaprod:branding:end -->
+
 #### **Summary:**
 
 This topic provides a comprehensive overview of designing a modern microservices architecture that balances flexibility, scalability, and robustness. It demonstrates how thoughtful design choices--such as using dynamic plugin management, protocol buffers for communication, and centralized logging--can significantly enhance a system's ability to adapt and grow over time. This discussion can serve as a valuable resource for developers and architects looking to build scalable and maintainable systems in a microservices environment. 
